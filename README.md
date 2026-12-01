@@ -21,7 +21,7 @@
 
 - **[LocumSure](https://kuldeepdev-beta.vercel.app/projects/locumsure)**: healthcare staffing marketplace. I built the doctor mobile app (Expo), the hirer portal and the admin panel (Next.js). Freelance project.
 - **[MTDC](https://kuldeepdev-beta.vercel.app/projects/mtdc)**: tourism booking mobile app (on [Google Play](https://play.google.com/store/apps/details?id=com.jk_1234.mtdc)), website and booking chatbot.
-- **[GeM BidOS](https://kuldeepdev-beta.vercel.app/projects/gem-bidos)**: my own SaaS for Government e-Marketplace sellers. In development, launching soon.
+- **[GeM BidOS](https://kuldeepdev-beta.vercel.app/projects/gem-bidos)**: my own SaaS for Government e-Marketplace sellers, at [gembidos.com](https://www.gembidos.com). Launching soon.
 - **[Bill Studio](https://kuldeepdev-beta.vercel.app/projects/bill-studio)**: billing, inventory and GST software with an Electron desktop app and an Expo mobile companion.
 - **[Shwane Luxe](https://kuldeepdev-beta.vercel.app/projects/shwane-luxe)**: e-commerce storefront and admin with Razorpay checkout.
 - **[Spartan: Daily Habit Tracker](https://play.google.com/store/apps/details?id=com.spartandisciplinenew.app)**: habit tracking mobile app on Google Play, built with Expo and React Native.
