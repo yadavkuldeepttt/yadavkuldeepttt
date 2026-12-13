@@ -23,7 +23,7 @@
 - **[LocumSure](https://kuldeepdev-beta.vercel.app/projects/locumsure)**: healthcare staffing marketplace. I built the doctor mobile app (Expo), the hirer portal and the admin panel (Next.js).
 - **[MTDC](https://kuldeepdev-beta.vercel.app/projects/mtdc)**: tourism booking mobile app (on [Google Play](https://play.google.com/store/apps/details?id=com.jk_1234.mtdc)), website and booking chatbot.
 - **[GeM BidOS](https://kuldeepdev-beta.vercel.app/projects/gem-bidos)**: SaaS for Government e-Marketplace sellers, at [gembidos.com](https://www.gembidos.com).
-- **[TenderAI](https://kuldeepdev-beta.vercel.app/projects/tenderai)**: AI-powered e-procurement portal for the Government of Maharashtra, with a guided tender-creation wizard and approval workflows. I handled the complete frontend and integrated the APIs provided by the client.
+- **[Apti Insights](https://kuldeepdev-beta.vercel.app/projects/apti-insights)**: influencer-marketing analytics platform. I designed and built the user interface with forms and campaign workflows, integrated APIs, and tested and fixed issues across the application, at [aptiinsights.com](https://www.aptiinsights.com).
 - **[Shwane Luxe](https://kuldeepdev-beta.vercel.app/projects/shwane-luxe)**: e-commerce storefront and admin with Razorpay checkout.
 - **[Spartan: Daily Habit Tracker](https://play.google.com/store/apps/details?id=com.spartandisciplinenew.app)**: habit tracking mobile app on Google Play, built with Expo and React Native.
 
